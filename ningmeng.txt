@@ -2,5 +2,5 @@
 # 一行一个设备机器码，格式 XXXX-XXXX-XXXX-XXXX
 # 订阅地址见下方 SUBSCRIBE 行
 SUBSCRIBE=http://www.饭太硬.cc/tv
-# B4D0-05ED-C428-1321
+B4D0-05ED-C428-1321
 EE9C-8185-6BD4-F831
