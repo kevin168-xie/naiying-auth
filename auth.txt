@@ -3,5 +3,6 @@
 # 版本号与官方订阅地址（软件读取；版本不一致会提示更新）
 VERSION=V1.0.5-V1
 #SUB=http://www.饭太硬.cc/tv
+SUB=https://raw.githubusercontent.com/kevin168-xie/naiying-sub/main/naiying-sub.json
 NYK-8B6B-D010-4105-1C42 yes #1
 NYK-02E1-0E69-364D-2852 #yichunlin
