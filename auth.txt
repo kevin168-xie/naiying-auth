@@ -2,6 +2,6 @@
 # 备注请单独占一行（以 # 开头），不要写在机器码行尾
 # 版本号与官方订阅地址（软件读取；版本不一致会提示更新）
 VERSION=V1.0.5-V1
-SUB=http://www.饭太硬.cc/tv
+#SUB=http://www.饭太硬.cc/tv
 NYK-8B6B-D010-4105-1C42 yes #1
 NYK-02E1-0E69-364D-2852 #yichunlin
