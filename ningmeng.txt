@@ -5,3 +5,4 @@ SUBSCRIBE=https://raw.githubusercontent.com/kevin168-xie/naiying-sub/main/naiyin
 B4D0-05ED-C428-1321
 EE9C-8185-6BD4-F831
 06CA-FF42-3803-67AF
+D030-5BD1-F83C-1448
